@@ -1,55 +1,38 @@
-# Hi, I’m Lee “blueaura” Mitchell 👋
-## Full-Stack Engineer & Technical Operations | U.S. Air Force Veteran
+# Hi, I’m Lee Mitchell 👋
+**Full-Stack Software Engineer | U.S. Air Force Veteran**
 
-I architect deterministic text-processing pipelines, full-stack data ingestion engines, and high-performance web systems using React/Next.js and Python ecosystems. Leveraging a rigorous military operations and quality assurance background, I bring an ironclad compliance and "zero-fail" validation mindset to data engineering and software development.
-
-### 🧠 Engineering Philosophy
-I believe that engineering rigor is the foundation of user trust. My workflow emphasizes:
-* **Performance-First Design:** Leveraging modern framework features (Next.js App Router, code-splitting) to optimize core web vitals and data processing speeds.
-* **Systematic QA:** Applying rubric-based validation and structured testing pipelines (Playwright/Jest) to ensure resilient, bug-free production code.
-* **Extensible Architecture:** Writing clean, strictly typed, and modular code layers that scale seamlessly with evolving product requirements.
+I build full-stack web applications, REST APIs, and automated test suites using **TypeScript, JavaScript, React, Next.js, and Python (FastAPI)**. With four years of U.S. Air Force operations experience, I focus on clean data validation, reproducible builds, and structured end-to-end testing.
 
 ---
 
-## 🛠️ Projects
+### 🛠️ Featured Projects
 
-### 🚀 AI Resume Reviewer — AI Semantic Evaluation & Token Extraction Engine
-[Code](https://github.com/codingguy927/ai-resume-reviewer) · [Live Demonstration](https://ai-resume-reviewer-app.vercel.app)
+**🚀 [AI Resume Reviewer](https://github.com/codingguy927/ai-resume-reviewer)** · [Live Demo](https://ai-resume-reviewer.vercel.app)
+* Built a Next.js (App Router) and TypeScript API pipeline (`/api/analyze-resume`) accepting both JSON text and PDF uploads parsed via `pdfjs-dist` on a Node runtime.
+* Implemented baseline keyword scoring alongside optional OpenAI (`gpt-4.1-mini`) evaluation with strict runtime JSON shape/type checks and graceful fallback warnings.
+* Visualized skill match breakdowns with Recharts and added CSV/PDF report exports.
+* **Stack:** Next.js, React, TypeScript, Tailwind CSS, OpenAI API, `pdfjs-dist`, Recharts
 
-* **Core Logic:** Designed an asynchronous pipeline that ingests raw document strings and executes structured, multi-tier text processing using LLM orchestration layers.
-* **Data Contracts:** Enforced strict, non-hallucinatory JSON Mode schemas to validate target variables including syntax alignment matrices and match-score deltas.
-* **Telemetry & Portability:** Vectorized comparative metrics into interactive analytics models using Recharts; implemented a low-level data serialization layer for seamless CSV/PDF stream exporting.
-* **Stack:** Next.js (App Router), TypeScript, Tailwind CSS, OpenAI API, Vercel
+**📈 [DashPro](https://github.com/codingguy927/dashpro-app)** · [Live Demo](https://dashpro-app.vercel.app)
+* Developed a client and task management dashboard featuring search, multi-criteria filtering, sorting, pagination, bulk actions, and CSV export.
+* Added ARIA accessibility selectors and automated verification using **Jest** unit tests, **Playwright** end-to-end specs (including download and DOM state checks), and GitHub Actions CI.
+* **Stack:** Next.js, React, JavaScript, Tailwind CSS, Recharts, Jest, Playwright
 
----
-
-### 📊 Job Tracker Dashboard — Stateful Application Tracking Pipeline
-[Code](https://github.com/codingguy927/job-tracker-dashboard) · [Live Demonstration](https://job-tracker-dashboard-one.vercel.app/)
-
-* **Core Logic:** Built a deterministic data management portal providing atomic CRUD operations for high-volume entry logging.
-* **Data Integrity:** Implemented client-side relational data parsing, state persistence via localStorage, and automated end-to-end integration test suites using Playwright to eliminate rendering anomalies.
-* **Stack:** Next.js, React, TypeScript, Tailwind CSS, Playwright
-
----
-
-### 📈 DashPro — Enterprise Client Telemetry Dashboard
-[Code](https://github.com/codingguy927/dashpro-app) · [Live Demonstration](https://dashpro-app.vercel.app/)
-
-* **Core Logic:** Architected a high-throughput client lifecycle interface optimized for rapid search tokenization, dynamic sorting logic, and server-adjacent client-side pagination.
-* **Telemetry:** Developed complex data visualization trees using asynchronous charting components to track structural pipeline health metrics.
-* **Stack:** Next.js, React, JavaScript, Tailwind CSS, Recharts
+**📊 [Job Tracker Dashboard](https://github.com/codingguy927/Job-tracker-dashboard)** · [Live Demo](https://job-tracker-dashboard-one.vercel.app)
+* Built a full-stack application tracker with Next.js App Router API routes, **Prisma ORM**, client-side `fetch` wrappers, and `localStorage` persistence.
+* Implemented status filtering, date/status sorting, and responsive tabular views.
+* **Stack:** Next.js, React, JavaScript, Prisma, Tailwind CSS
 
 ---
 
-## 🧰 Technical Ecosystem
-
-* **Languages & Core Frameworks:** JavaScript, TypeScript, Next.js (App Router), React, Node.js, Python (FastAPI/Pydantic)
-* **Data, Ingestion & Infrastructure:** SQL, PostgreSQL basics, JSON Schema Validation, AWS S3 file persistence, Vercel Deployment Pipelines
-* **Quality Assurance & Testing:** Jest, Playwright automated testing, CI/CD code workflows
+### 🧰 Technical Stack
+* **Languages:** TypeScript, JavaScript (ES6+), Python, SQL
+* **Frontend:** React, Next.js (App Router), Tailwind CSS, Recharts
+* **Backend & Data:** Node.js, Next.js API Routes, FastAPI, Pydantic, Prisma, PostgreSQL/SQLite
+* **Testing & Tooling:** Playwright, Jest, Git, GitHub Actions, Vercel
 
 ---
 
-## 📫 Contact
-
-* **Email:** leemitchell1245@gmail.com  
-* **Availability:** Open to full-time remote corporate roles, freelance engineering, and specialized technical operations contracts.
+### 📫 Contact
+* **Email:** leemitchell1245@gmail.com
+* **Availability:** Open to remote software engineering, full-stack development, and AI/technical evaluation contracts.
